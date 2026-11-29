@@ -5,10 +5,10 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+Hp/Cfh6wgQm9iaVZQTiDigJQgQnVsZ2FyaWEK4pqhIDcg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
+vless://975223b8-1480-4f43-b002-96a9e7c36685@p2real4.greewebservices.ir:1340?encryption=none&security=reality&sni=play.googleapis.com&fp=chrome&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&sid=9b60d3&type=tcp&headerType=none#🇧🇬 Bulgaria | Alexhost S.R.L. 1
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#🇧🇬 Bulgaria | LAYER6 1
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?encryption=none&security=reality&flow=xtls-rprx-vision&type=tcp&sni=gateway.icloud.com&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&sid=77bb0d07bddbc832#🇧🇬 Bulgaria | LAYER6 2
 vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?security=reality&encryption=none&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=77bb0d07bddbc832#🇧🇬 Bulgaria | LAYER6 3
-vless://963A4918-A630-29DA-A873-093CDF8AD784@still-bar-5702.vpnetwork3567.workers.dev:443?encryption=none&type=ws&security=tls&sni=still-bar-5702.vpnetwork3567.workers.dev&alpn=http%2F1.1&host=still-bar-5702.vpnetwork3567.workers.dev&path=%2F#🇧🇬 Bulgaria | M247 Europe SRL 1
-vless://963A4918-A630-29DA-A873-093CDF8AD784@still-bar-5702.vpnetwork3567.workers.dev:443?encryption=none&security=tls&type=ws#🇧🇬 Bulgaria | M247 Europe SRL 2
 ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@213.183.63.60:9098#🇧🇬 Bulgaria | Melbikomas UAB 1
 ss://YWVzLTI1Ni1jZmI6VmNGdXlYdk5EMnlRV1NGWQ@213.183.63.60:9054#🇧🇬 Bulgaria | Melbikomas UAB 2
+vless://9708a7c5-cf08-454c-bde8-c2100d854b56@213.183.53.49:8465?&security=tls&fp=android&sni=packs.plumstatic.com&type=ws&headerType=none&path=%2Fws#🇧🇬 Bulgaria | Melbikomas UAB 3

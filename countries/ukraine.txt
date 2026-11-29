@@ -5,8 +5,8 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HuvCfh6YgQm9iaVZQTiDigJQgVWtyYWluZQrimqEgNSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=ios#🇺🇦 Ukraine | ON-LINE 1
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http/1.1&type=ws&host=bitter-math-4364.vpnetwork3567.workers.dev&path=/#🇺🇦 Ukraine | ON-LINE 1
 trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=bitter-math-4364.vpnetwork3567.workers.dev&path=%2F&fp=android#🇺🇦 Ukraine | ON-LINE 2
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=firefox#🇺🇦 Ukraine | ON-LINE 3
-trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?type=ws&security=tls&fp=chrome&host=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http/1.1#🇺🇦 Ukraine | ON-LINE 4
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?security=tls&sni=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&type=ws&host=bitter-math-4364.vpnetwork3567.workers.dev&path=%2F&fp=firefox#🇺🇦 Ukraine | ON-LINE 3
+trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=firefox#🇺🇦 Ukraine | ON-LINE 4
 trojan://963A4918-A630-29DA-A873-093CDF8AD784@bitter-math-4364.vpnetwork3567.workers.dev:443?type=ws&security=tls&host=bitter-math-4364.vpnetwork3567.workers.dev&alpn=http%2F1.1&fp=safari#🇺🇦 Ukraine | ON-LINE 5
