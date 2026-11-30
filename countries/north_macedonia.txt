@@ -3,9 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBOb3J0aCBNYWNlZG9uaWEK4pqhIDQg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+MjSBCb2JpVlBOIOKAlCBOb3J0aCBNYWNlZG9uaWEK4pqhIDIg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://db57c865-2318-4fd2-8aea-e8ba58ec696d@212.41.9.190:2053?encryption=none&pbk=imLsTJWqsJvY4Lu9exzN3lWG788xbeu1ujMO1vOxL3U&security=reality&serviceName=cas-mk&sid=d2b34f75&sni=s3.storage.selcloud.ru&type=grpc&fp=edge#🌍 North Macedonia | Andrew Kristuli 1
-vless://db57c865-2318-4fd2-8aea-e8ba58ec696d@212.41.9.190:2053?encryption=none&pbk=imLsTJWqsJvY4Lu9exzN3lWG788xbeu1ujMO1vOxL3U&security=reality&serviceName=cas-mk&sid=d2b34f75&sni=s3.storage.selcloud.ru&type=grpc&fp=edge#🌍 North Macedonia | Andrew Kristuli 2
-vless://db57c865-2318-4fd2-8aea-e8ba58ec696d@212.41.9.190:2053?pbk=imLsTJWqsJvY4Lu9exzN3lWG788xbeu1ujMO1vOxL3U&security=reality&serviceName=cas-mk&sid=d2b34f75&sni=s3.storage.selcloud.ru&type=grpc&fp=ios#🌍 North Macedonia | Andrew Kristuli 3
-vless://db57c865-2318-4fd2-8aea-e8ba58ec696d@212.41.9.190:2053?encryption=none&pbk=imLsTJWqsJvY4Lu9exzN3lWG788xbeu1ujMO1vOxL3U&security=reality&serviceName=cas-mk&sid=d2b34f75&sni=s3.storage.selcloud.ru&type=grpc&fp=firefox#🌍 North Macedonia | Andrew Kristuli 4
+vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@138.124.252.231:443?flow=xtls-rprx-vision&security=reality&sni=tyumen.autorazbor.org&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179#🌍 North Macedonia | Global Connectivity So... 1
+vless://9210aa8d-dd42-41c3-b7ca-e03828bd1760@138.124.252.231:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&security=reality&sid=6ba85179&sni=tyumen.autorazbor.org&type=tcp#🌍 North Macedonia | Global Connectivity So... 2
