@@ -3,9 +3,8 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgNCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HsPCfh78gQm9iaVZQTiDigJQgS2F6YWtoc3RhbgrimqEgMyDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443/?type=ws&encryption=none&flow=&path=%2Fvless%2F&security=tls&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 1
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@38.107.234.57:8443?path=/vless/&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 2
-vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&host=3h-kazakhstan1.09vpn.com&fp=chrome&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 3
-vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=chrome&sid=83&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE#🇰🇿 Kazakhstan | PE Fedinyak Sergey Vya... 1
+vless://2424febb-43cb-488d-bdd1-401e923c8e48@3h-kazakhstan1.09vpn.com:8443?path=/vless/&security=tls&encryption=none&insecure=0&host=3h-kazakhstan1.09vpn.com&fp=chrome&type=ws&allowInsecure=0&sni=3h-kazakhstan1.09vpn.com#🇰🇿 Kazakhstan | Newserverlife 1
+vless://f54cfa31-0056-4356-a75d-edbdfc083e57@5.180.46.49:443?encryption=none&type=tcp&security=reality&fp=firefox&pbk=nDp_HmsGvn3Qvd956JvYIK47hEVamtHDTznOgknZgW4&sni=stats.vk-portal.net&sid=65484b157d7fd224&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | NLS Kazakhstan 1
+vless://2bf1851b-60ae-46c9-a6e7-ca375489a865@5.180.46.49:443?encryption=none&type=tcp&security=reality&fp=firefox&pbk=nDp_HmsGvn3Qvd956JvYIK47hEVamtHDTznOgknZgW4&sni=stats.vk-portal.net&sid=65484b157d7fd224&flow=xtls-rprx-vision#🇰🇿 Kazakhstan | NLS Kazakhstan 2
