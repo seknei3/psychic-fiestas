@@ -3,7 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HufCfh7cgQm9iaVZQTiDigJQgVMO8cmtpeWUK4pqhIDIg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HufCfh7cgQm9iaVZQTiDigJQgVMO8cmtpeWUK4pqhIDQg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NWt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06OWFaRkZVaDJPbG4vTTcxak8yd0VRSkV4RjlNSnRzZGtIZy9sVWIzOXVnTT0@206.1.102.18:34315#🇹🇷 Türkiye | Netlen Internet Hizmet... 1
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206NWt2WlA0dEIvMitsRXo1bndieGJtNkxUQTkxaSs3R1lLZlJndWxqSnNJVT06OWFaRkZVaDJPbG4vTTcxak8yd0VRSkV4RjlNSnRzZGtIZy9sVWIzOXVnTT0@206.1.102.18:34315#🇹🇷 Türkiye | Netlen Internet Hizmet... 2
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWlp6Zm8xbXFIN1BxbmxvQW9nZGkyWEJobGdpb2ZNeQ@tr.subscriptionservice.ir:2089#🇹🇷 Türkiye | YottaSrc 1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpsWlp6Zm8xbXFIN1BxbmxvQW9nZGkyWEJobGdpb2ZNeQ@tr.subscriptionservice.ir:2089#🇹🇷 Türkiye | YottaSrc 2
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089#🇹🇷 Türkiye | YottaSrc 3
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpieGF0RnYwV1ZXNTlIZ0RuWjJpSkdNSGRYYXd6VC1GSA@tr.subscriptionservice.ir:2089#🇹🇷 Türkiye | YottaSrc 4
