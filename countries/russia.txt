@@ -5,4 +5,4 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+Ht/Cfh7ogQm9iaVZQTiDigJQgUnVzc2lhCuKaoSAxINC/0YDQvtCy0LXRgNC10L3QvdGL0YUg0YHQtdGA0LLQtdGA0L7Qsg==
 
-vless://ef02c262-77a0-429f-8b8f-9eb6ad18f8c0@176.57.215.54:37508?pbk=_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8&security=reality&sid=d3&sni=www.oracle.com&type=grpc&fp=safari#🇷🇺 Russia | JSC "TIMEWEB" 1
+vless://ef02c262-77a0-429f-8b8f-9eb6ad18f8c0@176.57.215.54:37508?pbk=_Iqh4SUi85b59zoNhLWVZrSGMNa45OTgK3fWrjZI0l8&security=reality&sid=d3&sni=www.oracle.com&type=grpc&fp=edge#🇷🇺 Russia | JSC "TIMEWEB" 1
