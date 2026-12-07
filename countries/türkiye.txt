@@ -3,6 +3,7 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HufCfh7cgQm9iaVZQTiDigJQgVMO8cmtpeWUK4pqhIDEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
+#announce: base64:8J+HufCfh7cgQm9iaVZQTiDigJQgVMO8cmtpeWUK4pqhIDIg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
 vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.130.96:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=tr1.nfnpx.online&fp=firefox&pbk=dWUKzsWndrLpQtQo70Nm55KblSYTC2GEYWFYGPFn60I&sid=76fcb5564b425e62&spx=%2F#🇹🇷 Türkiye | H2nexus Cloud Services... 1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppVmQ0X2d6U1NSTFRwbHA3Yjd4ZUNYU2w0WHNsdVRpcA==@trtn.fusetea.ir:4050#🇹🇷 Türkiye | YottaSrc 1

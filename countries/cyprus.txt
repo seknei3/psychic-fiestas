@@ -5,4 +5,4 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+MjSBCb2JpVlBOIOKAlCBDeXBydXMK4pqhIDEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://8c0690fc-6fc2-45fd-b41d-60ec999eb70f@vde.b.qaz.it.com:9543?encryption=none&type=tcp&security=reality&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sni=storage.yandexcloud.net&sid=123abcdf&flow=xtls-rprx-vision#🌍 Cyprus | Hostman LTD 1
+vless://a9b542bb-38ef-4cb4-9bba-0741f84222af@vde.b.qaz.it.com:9543?encryption=none&type=tcp&security=reality&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sni=storage.yandexcloud.net&sid=123abcdf&flow=xtls-rprx-vision#🌍 Cyprus | Hostman LTD 1
