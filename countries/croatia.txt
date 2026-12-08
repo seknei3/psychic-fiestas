@@ -3,7 +3,9 @@
 #subscription-userinfo: upload=0; download=0; total=107374182400; expire=1798761600
 #support-url: https://bobivpn.netlify.app/
 #profile-web-page-url: https://bobivpn.netlify.app/
-#announce: base64:8J+HrfCfh7cgQm9iaVZQTiDigJQgQ3JvYXRpYQrimqEgMiDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
+#announce: base64:8J+HrfCfh7cgQm9iaVZQTiDigJQgQ3JvYXRpYQrimqEgNCDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://9a5e7b1c-bf39-4b1f-891f-ac87824ee38f@23.95.72.244:50131?security=reality&encryption=none&pbk=D-7bbtY-0R7n8bX_n-tMlnNPkgy1-y7zaxQvmHrcAHQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api.adidas.com&sid=edcd88f8279bfd9b#🇭🇷 Croatia | Global Connectivity So... 1
-vless://9a5e7b1c-bf39-4b1f-891f-ac87824ee38f@23.95.72.244:50131?security=reality&encryption=none&pbk=D-7bbtY-0R7n8bX_n-tMlnNPkgy1-y7zaxQvmHrcAHQ&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=api.adidas.com&sid=edcd88f8279bfd9b#🇭🇷 Croatia | Global Connectivity So... 2
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?type=grpc&security=tls&fp=firefox&sni=shop-2pbd.sagereef.org&serviceName=mobile.api.Event#🇭🇷 Croatia | MAXKO d.o.o. 1
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?type=grpc&security=tls&fp=firefox&sni=shop-2pbd.sagereef.org&serviceName=mobile.api.Event#🇭🇷 Croatia | MAXKO d.o.o. 2
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@shop-2pbd.sagereef.org:443?encryption=none&type=grpc&security=tls&sni=shop-2pbd.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#🇭🇷 Croatia | MAXKO d.o.o. 3
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@45.95.169.44:443?type=grpc&security=tls&sni=shop-2pbd.sagereef.org&fp=firefox&alpn=h2&serviceName=mobile.api.Event#🇭🇷 Croatia | MAXKO d.o.o. 4

@@ -5,4 +5,4 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HqPCfh78gQm9iaVZQTiDigJQgQ3plY2hpYQrimqEgMSDQv9GA0L7QstC10YDQtdC90L3Ri9GFINGB0LXRgNCy0LXRgNC+0LI=
 
-vless://4fa0ca1b-0742-419d-8fd2-3f698e06b206@109.238.94.140:8443?encryption=none&security=reality&sni=w-mebel.pro&fp=firefox&flow=xtls-rprx-vision&type=tcp&pbk=YhT24GkuI1r7Fwo8pxIYH3CmTtbRlYs5X7fWtYp3vTY&sid=05f4f85fdc6c1379#🇨🇿 Czechia | SmartApe OU 1
+vless://d5b9b669-40f8-4cbb-9920-073e63301391@177.1.189.70:2083?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=y3Xtb-sqye2rjAPJLPoFrPWBlGs2ifSG14FjTUxyCGg&sid=19e7c4a5b3d2f841&sni=ams.shelter-vpn.site#🇨🇿 Czechia | Host-Telecom.com s.r.o. 1
