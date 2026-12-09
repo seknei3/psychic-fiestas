@@ -5,4 +5,4 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HtfCfh7kgQm9iaVZQTiDigJQgUG9ydHVnYWwK4pqhIDEg0L/RgNC+0LLQtdGA0LXQvdC90YvRhSDRgdC10YDQstC10YDQvtCy
 
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.bing.com&fp=qq&flow=xtls-rprx-vision&sid=7f1e29593aa94ad1&pbk=tfFzmbVByvoZxxIEUiHMv22_k0-nQz00L0XjU0bd_Fc&encryption=none#🇵🇹 Portugal | Datacamp 1
+vless://f2075382-3d59-4f91-8e39-4f4b182a59f1@2.59.41.13:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&sni=ru3.rupanel.top&fp=firefox&pbk=GTs5SqGVY18UFwYdGP6tfzMh_7zDxoo-LVC9N8zm724&sid=f44a07a43bc60e07#🇵🇹 Portugal | Global Connectivity So... 1
