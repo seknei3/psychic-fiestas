@@ -5,4 +5,4 @@
 #profile-web-page-url: https://bobivpn.netlify.app/
 #announce: base64:8J+HufCfh7wgQm9iaVZQTiDigJQgVGFpd2FuCuKaoSAxINC/0YDQvtCy0LXRgNC10L3QvdGL0YUg0YHQtdGA0LLQtdGA0L7Qsg==
 
-trojan://aa2a99aedbb0487a@203.74.127.194:20005?security=tls&sni=it194.pacemakere.com#🇹🇼 Taiwan | Chunghwa Telecom Co., . 1
+vless://3963f2bd-4aea-4461-b8e5-d485c76de9ce@154.9.247.40:443?&security=reality&flow=xtls-rprx-vision&pbk=5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I&sid=67e88077ab331caa&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F#🇹🇼 Taiwan | Chunghwa Telecom Co., . 1
